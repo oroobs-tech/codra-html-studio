@@ -1,0 +1,12 @@
+{
+  "$schema": "./node_modules/wrangler/config-schema.json",
+  "name": "codra-html-studio",
+  "main": "dist/server/index.js",
+  "compatibility_date": "2026-12-04",
+  "workers_dev": true,
+  "preview_urls": false,
+  "build": { "command": "node scripts/build.mjs" },
+  "d1_databases": [
+    { "binding": "DB", "database_name": "codra-html-studio", "migrations_dir": "drizzle" }
+  ]
+}

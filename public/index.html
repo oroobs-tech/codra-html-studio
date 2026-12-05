@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f5fbff">
+<meta name="description" content="كودرا، الاستوديو البرمجي التفاعلي لتعلّم HTML">
+<title>كودرا | الاستوديو البرمجي التفاعلي</title>
+<link rel="icon" href="/codra-logo.png">
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="stylesheet" href="/style.css">
+<script type="module" src="/app.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">انتقلي إلى المحتوى</a>
+<header class="topbar">
+  <button class="brand" type="button" data-go="home" aria-label="كودرا، الرئيسية"><span class="brand-mark logo-art" aria-hidden="true"><img src="/codra-logo.png" alt=""></span><span>كودرا<small>الاستوديو البرمجي</small></span></button>
+  <div class="top-actions"><span id="connection" class="connection" role="status"></span><button class="btn quiet" id="teacher-open" type="button">دخول المعلمة</button></div>
+</header>
+<main id="main" tabindex="-1"></main>
+<footer class="footer"><span>كودرا · الاستوديو البرمجي التفاعلي</span><span>المعلمة / عروب المالكي</span></footer>
+<dialog id="entry" aria-labelledby="entry-title">
+  <form id="student-form">
+    <div class="dialog-heading"><h2 id="entry-title">ابدئي التعلّم</h2><button type="button" class="btn quiet" data-close="entry">إغلاق</button></div>
+    <p class="subtle">سيظهر اسمكِ على الشهادة وتُحفظ نتائج الدروس في لوحة المعلمة.</p>
+    <label>الاسم الثلاثي<input name="name" placeholder="سارة أحمد محمد" maxlength="100" autocomplete="off" required></label>
+    <label>الصف<input name="group" placeholder="1/1" maxlength="40" autocomplete="off" required></label>
+    <p class="error" id="student-error" role="alert"></p>
+    <button class="btn primary" type="submit">ابدئي التعلّم</button>
+  </form>
+</dialog>
+<dialog id="teacher-dialog" aria-labelledby="teacher-title"></dialog>
+<dialog id="download-dialog" aria-labelledby="download-title">
+  <h2 id="download-title"></h2>
+  <div class="actions dialog-actions"><a id="download-link" class="btn primary" download></a><button type="button" class="btn quiet" data-close="download-dialog">إغلاق</button></div>
+</dialog>
+<div id="toast" class="toast" role="status" hidden></div>
+</body>
+</html>
